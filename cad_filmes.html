@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="shortcut icon" href="VHS.png">
+    <title>Cadastrar Filme • Admin</title>
+
+    <style>
+        :root {
+            --bg1: #0b0f1a;
+            --bg2: #131a2c;
+            --card: #1e273d;
+            --text: #f5f6fa;
+            --accent: #b76df5;
+        }
+
+        body {
+            margin: 0;
+            font-family: "Segoe UI", sans-serif;
+            background: var(--bg1);
+            color: var(--text);
+        }
+
+        header {
+            background: #111624;
+            padding: 20px;
+            text-align: center;
+            font-size: 22px;
+            font-weight: bold;
+            color: #8ea4ff;
+            letter-spacing: 1px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+        }
+
+        nav {
+            background: #141a2b;
+            border-bottom: 2px solid #273050;
+        }
+
+        nav ul {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            list-style: none;
+            justify-content: center;
+        }
+
+        nav ul li a {
+            color: #cdd5ff;
+            padding: 14px 20px;
+            display: block;
+            text-decoration: none;
+            border-left: 1px solid #1f263b;
+            border-right: 1px solid #1f263b;
+            transition: 0.2s;
+        }
+
+        nav ul li a:hover {
+            background: #1d2540;
+            color: white;
+            text-shadow: 0 0 6px #859aff;
+        }
+
+        .container {
+            max-width: 650px;
+            margin: 40px auto;
+            padding: 20px;
+            background: var(--card);
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.35);
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 10px;
+            font-size: 1.6rem;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: var(--accent);
+        }
+
+        label {
+            display: block;
+            margin: 12px 0 6px;
+            font-size: 0.95rem;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            border-radius: 8px;
+            border: none;
+            background: #141c2b;
+            color: var(--text);
+            font-size: 0.95rem;
+            outline: none;
+        }
+
+        textarea {
+            height: 120px;
+            resize: none;
+        }
+
+        .btn {
+            width: 100%;
+            background: var(--accent);
+            border: none;
+            padding: 12px;
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 18px;
+            transition: 0.2s;
+            color: #0b0613;
+        }
+
+        .btn:hover {
+            filter: brightness(1.15);
+        }
+
+        footer {
+            margin-top: 60px;
+            font-size: 13px;
+            color: rgba(230, 238, 246, 0.6);
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>📽️ Cadastrar Filme</header>
+
+    <nav>
+        <ul>
+            <li><a href="menu_admin.html">🏠 Início</a></li>
+            <li><a href="cad_filmes.html">📽️ Cadastrar Filme</a></li>
+            <li><a href="lista_filmes.php">🎞️ Gerenciar Filmes</a></li>
+            <li><a href="lista_clientes.php">👥 Usuários</a></li>
+            <li><a href="pedidos.php">📦 Pedidos</a></li>
+            <li><a href="relatorios.php">📊 Relatórios</a></li>
+            <li><a href="logout.php" class="logout">🚪 Sair</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <h1>Cadastrar Filme</h1>
+        <h2>Novo Filme</h2>
+
+        <form action="cad_filmes.php" method="POST">
+
+            <label>Nome do Filme</label>
+            <input type="text" name="nome_filme" required>
+
+            <label>Título Original</label>
+            <input type="text" name="titulo_original" required>
+
+            <label>Ano de Lançamento</label>
+            <input type="number" name="data_lancamento" min="1900" max="2099" required>
+
+            <label>Duração (ex: 2h15min)</label>
+            <input type="text" name="duracao" required>
+
+            <label>Gênero</label>
+            <input type="text" name="genero" required>
+
+            <label>Era (máximo 50 caracteres)</label>
+            <input type="text" name="era" maxlength="50" required>
+
+            <label>Diretor</label>
+            <input type="text" name="diretor" required>
+
+            <label>Sinopse</label>
+            <textarea name="sinopse"></textarea>
+
+
+            <label>URL do Poster</label>
+            <input type="text" name="poster">
+
+            <label>Valor</label>
+            <input type="number" name="valor">
+
+            <label>Estoque</label>
+            <input type="number" name="estoque">
+
+            <button class="btn" type="submit">Cadastrar Filme</button>
+        </form>
+    </div>
+    <footer>© Durval VHS • 2025</footer>
+</body>
+
+</html>

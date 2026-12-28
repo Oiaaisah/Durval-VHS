@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Sobre o Projeto – Durval VHS</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: #0b0f1a;
+            color: #f0f0f0;
+        }
+
+        #inicio {
+            --bg: #0f1724;
+            --card: #0b1220;
+            --accent: #82cbc4;
+            --muted: #94a3b8;
+            font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+        }
+
+        #login {
+            --bg: #0f1724;
+            --card: #0b1220;
+            --accent: #ff914d;
+            --muted: #94a3b8;
+            font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+
+        }
+
+        #cadastro {
+            --bg: #0f1724;
+            --card: #0b1220;
+            --accent: #ff66c4;
+            --muted: #94a3b8;
+            font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+
+        }
+
+        #sobre {
+            --bg: #0f1724;
+            --card: #0b1220;
+            --accent: #0cc0df;
+            --muted: #94a3b8;
+            font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* ====== HEADER ====== */
+        header {
+            width: 100%;
+            background: rgba(11, 18, 32, 0.9);
+            backdrop-filter: blur(8px);
+            padding: 14px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 10;
+        }
+
+        header img {
+            width: 150px;
+            height: auto;
+        }
+
+        header.hide {
+            transform: translateY(-100%);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 24px;
+        }
+
+        nav a {
+            color: #e6eef6;
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.2s;
+        }
+
+        nav a:hover {
+            color: var(--accent);
+        }
+
+        .header {
+            background: #111827;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 0 10px #0008;
+        }
+
+
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            background: #111827;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 0 15px #00008050;
+            line-height: 1.7;
+        }
+
+        h2 {
+            color: #9ab4ff;
+            margin-top: 25px;
+        }
+
+        p {
+            font-size: 16px;
+            color: #e5e7eb;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .footer {
+            margin-top: 40px;
+            padding: 20px;
+            text-align: center;
+            color: #9ca3af;
+        }
+    </style>
+</head>
+
+<body>
+    <header id="menu">
+        <h1><img src="LogoSemFundo.png" alt="Logo Durval"></h1>
+        <nav>
+            <ul>
+                <li id="inicio"><a href="inicio.html">Início</a></li>
+                <li id="login"><a href="login.php">Login</a></li>
+                <li id="cadastro"><a href="cadastro.html">Cadastrar</a></li>
+                <li id="sobre"><a href="sobre.html">Sobre Nós</a></li>
+            </ul>
+        </nav>
+    </header>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br> 
+       
+    
+    <h1 style="margin: 0; font-size: 32px; color: #9ab4ff; padding: 30px;
+            text-align: center;">Sobre o Projeto – Durval VHS</h1>
+
+    <div class="container">
+
+        <h2>📀 O que é o projeto?</h2>
+        <p>
+            O <strong>Durval VHS</strong> é um sistema web desenvolvido para aluguel de filmes e que facilita a
+            administração dos donos da empresa. A Durval VHS é uma locadora
+            retrô, inspirada nas antigas videolocadoras. O objetivo do projeto é
+            oferecer uma experiência simples e funcional de navegação, cadastro, aluguel
+            de filmes e administração de produtos.
+        </p>
+
+        <h2>🎯 Objetivos do sistema</h2>
+        <ul>
+            <li>Permitir que usuários criem contas e gerenciem seus dados.</li>
+            <li>Oferecer um catálogo de filmes cadastrados no banco de dados.</li>
+            <li>Simular o processo de aluguel com validade e valor total.</li>
+            <li>Disponibilizar painel administrativo para gerenciar filmes.</li>
+            <li>Reproduzir visual e experiência inspirados no estilo retrô.</li>
+        </ul>
+
+        <h2>🧩 Funcionalidades</h2>
+
+        <h3>Área do Usuário</h3>
+        <ul>
+            <li>Cadastro e login com sessão.</li>
+            <li>Atualização de perfil.</li>
+            <li>Visualização dos filmes alugados.</li>
+            <li>Histórico completo de pedidos.</li>
+        </ul>
+
+        <h3>Área de Filmes</h3>
+        <ul>
+            <li>Listagem de filmes disponíveis.</li>
+            <li>Página individual de detalhes do filme.</li>
+            <li>Função de aluguel com cálculo automático.</li>
+        </ul>
+
+        <h3>Painel Administrativo</h3>
+        <ul>
+            <li>Cadastro, edição e exclusão de filmes.</li>
+            <li>Envio e controle de imagens.</li>
+            <li>Gerência de informações como título, gênero, duração, era e sinopse.</li>
+        </ul>
+
+        <h2>🛠 Tecnologias Utilizadas</h2>
+        <ul>
+            <li><strong>PHP</strong> – Processamento das regras do sistema.</li>
+            <li><strong>MySQL</strong> – Armazenamento de usuários, filmes e pedidos.</li>
+            <li><strong>HTML5 + CSS</strong> – Interface e estilização.</li>
+            <li><strong>JavaScript</strong> (em algumas partes) – Interações.</li>
+            <li><strong>Sessions</strong> – Controle de Login e permissões.</li>
+        </ul>
+
+        <!-- SCRIPT PARA ESCONDER O MENU AO ROLAR -->
+        <script>
+            let lastScroll = 0;
+            const header = document.getElementById("menu");
+
+            window.addEventListener("scroll", () => {
+                const currentScroll = window.pageYOffset;
+
+                if (currentScroll > lastScroll && currentScroll > 80) {
+                    header.classList.add("hide");
+                } else {
+                    header.classList.remove("hide");
+                }
+
+                lastScroll = currentScroll;
+            });
+        </script>
+
+        <div class="footer">
+            © 2025 – Projeto Durval VHS.
+        </div>
+
+</body>
+
+</html>

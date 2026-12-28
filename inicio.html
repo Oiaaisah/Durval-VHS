@@ -1,0 +1,140 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="shortcut icon" href="VHS.png">
+  <title>Durval VHS</title>
+  <style>
+    #inicio{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --accent:#82cbc4;
+      --muted:#94a3b8;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    #login{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --accent:#ff914d;
+      --muted:#94a3b8;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  
+    }
+
+    #cadastro{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --accent:#ff66c4;
+      --muted:#94a3b8;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  
+    }
+
+    #sobre{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --accent:#0cc0df;
+      --muted:#94a3b8;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  
+    }
+
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      min-height:100vh;
+      background:linear-gradient(180deg,#071126 0%,#0b1220 100%);
+      color:#e6eef6;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      -webkit-font-smoothing:antialiased;
+    }
+
+    header{
+      width:100%;
+      background:#0b1220;
+      padding:16px 5%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      box-shadow:0 4px 14px rgba(0,0,0,0.3);
+      position:sticky;
+      top:0;
+      z-index:10;
+    }
+  
+
+    nav ul{list-style:none;display:flex;gap:24px;}
+    nav a{
+      color:#e6eef6;
+      text-decoration:none;
+      font-weight:500;
+      transition:0.2s;
+    }
+    nav a:hover{color:var(--accent)}
+
+    main{
+      flex:1;
+      width:min(960px,90%);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+    }
+    section.hero{
+      background:rgba(255,255,255,0.03);
+      border-radius:14px;
+      padding:40px;
+      box-shadow:0 8px 30px rgba(2,6,23,0.6);
+    }
+    h2{font-size:28px;margin-bottom:10px}
+    p.lead{color:var(--muted);margin-bottom:24px}
+    .btn{
+      display:inline-block;
+      font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+      background:linear-gradient(90deg,#a9e9f1);
+      color:#05201a;
+      padding:12px 20px;
+      border-radius:10px;
+      font-weight:600;
+      text-decoration:none;
+      transition:0.2s;
+    }
+    .btn:hover{transform:scale(1.05)}
+
+    footer {
+      margin-top: 60px;
+      font-size: 13px;
+      color: rgba(230, 238, 246, 0.6);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1><img src="LogoSemFundo.png" alt="Logo Durval" width="150" height="150"></h1>
+    <nav>
+      <ul>
+        <li id="inicio"><a href="inicio.html">Início</a></li>
+        <li id="login"><a href="login.php">Login</a></li>
+        <li id="cadastro"><a href="cadastro.html">Cadastrar</a></li>
+        <li id="sobre"><a href="sobre.html">Sobre Nós</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    
+    <section class="hero">
+      <h2>Durval VHS</h2>
+      
+      <p class="lead">Alugue os melhores filmes com a Durvals VHS</p>
+      <a class="btn" href="login.php">Entrar agora</a>
+    </section>
+  </main>
+  <footer>© Durval VHS • 2025</footer>
+</body>
+</html>
+
+

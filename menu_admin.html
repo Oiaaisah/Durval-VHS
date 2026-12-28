@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Painel Administrativo</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0b0f1a;
+            color: #fff;
+        }
+
+        /* ===== HEADER ===== */
+        header {
+            background: #111829;
+            padding: 20px 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 0 18px rgba(0,0,0,0.5);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 26px;
+            letter-spacing: 1px;
+        }
+
+        .menu-toggle {
+            display: none;
+            font-size: 26px;
+            cursor: pointer;
+        }
+
+        /* ===== NAVBAR ===== */
+        nav {
+            background: #131c32;
+            box-shadow: 0 0 15px rgba(0,0,0,0.4);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            margin: 0;
+            padding: 12px 25px;
+            gap: 22px;
+        }
+
+        nav ul li a {
+            color: #d6d8f3;
+            text-decoration: none;
+            font-size: 16px;
+            padding: 8px 14px;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            background: #2d3a67;
+            color: #fff;
+        }
+
+        .logout {
+            color: #ff6d6d !important;
+            font-weight: bold;
+        }
+
+        /* ===== MAIN CONTAINER ===== */
+        main {
+            max-width: 1000px;
+            margin: 60px auto;
+            background: rgba(20, 25, 40, 0.85);
+            padding: 35px;
+            border-radius: 20px;
+            box-shadow: 0 0 25px rgba(0,0,0,0.6);
+        }
+
+        h2 {
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+
+        p {
+            color: #c2c6dd;
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        /* ===== CARDS / ATALHOS ===== */
+        section {
+            margin-top: 30px;
+        }
+
+        section h3 {
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+
+        section ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        section ul li {
+            margin: 8px 0;
+        }
+
+        section ul li a {
+            text-decoration: none;
+            color: #9fb3ff;
+            background: rgba(255,255,255,0.05);
+            padding: 10px 14px;
+            border-radius: 8px;
+            display: inline-block;
+            transition: 0.3s;
+        }
+
+        section ul li a:hover {
+            background: #2d3a67;
+            color: #fff;
+        }
+
+        /* ===== MENU RESPONSIVO ===== */
+        @media (max-width: 768px) {
+            .menu-toggle {
+                display: block;
+            }
+
+            nav ul {
+                display: none;
+                flex-direction: column;
+                background: #131c32;
+                padding: 15px;
+            }
+
+            nav ul.active {
+                display: flex;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🎬 Painel do Administrador</h1>
+    <span class="menu-toggle" onclick="toggleMenu()">☰</span>
+</header>
+
+<nav>
+    <ul id="menu">
+        <li><a href="cad_filmes.html">📽️ Cadastrar Filme</a></li>
+        <li><a href="lista_filmes.php">🎞️ Gerenciar Filmes</a></li>
+        <li><a href="lista_clientes.php">👥 Usuários</a></li>
+        <li><a href="pedidos.php">📦 Pedidos</a></li>
+        <li><a href="relatorios.php">📊 Relatórios</a></li>
+        <li><a href="logout.php" class="logout">🚪 Sair</a></li>
+    </ul>
+</nav>
+
+<main>
+    <h2>Bem-vindo, Administrador!</h2>
+    <p>Use o menu acima para gerenciar filmes, pedidos, relatórios e usuários do sistema.</p>
+
+    <section>
+        <h3>Atalhos Rápidos</h3>
+        <ul>
+            <li><a href="cad_filmes.html">➕ Cadastrar novo filme</a></li>
+            <li><a href="lista_clientes.php">📋 Ver todos os usuários</a></li>
+            <li><a href="relatorios.php">📊 Gerar relatórios</a></li>
+        </ul>
+    </section>
+</main>
+
+<script>
+    function toggleMenu() {
+        document.getElementById('menu').classList.toggle('active');
+    }
+</script>
+
+</body>
+</html>
